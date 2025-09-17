@@ -1,6 +1,6 @@
 # User Testing Profiles for Risk Maturity Snapshot
 
-Here are four user profiles designed to guide preview user testing. These personas represent the key segments of the target audience and will help in evaluating the app's usability, clarity, and overall value from different perspectives.
+Here are four user profiles designed to guide preview user testing. These personas represent the key segments of the target audience and will help in evaluating the app'''s usability, clarity, and overall value from different perspectives.
 
 ---
 
@@ -29,7 +29,7 @@ Here are four user profiles designed to guide preview user testing. These person
 *   **Role:** Chief Financial Officer (CFO)
 *   **Organization:** Miller Precision Parts, a traditional, family-owned manufacturing firm (500 employees).
 *   **Technical Proficiency:** Medium. He uses standard business software but is not an early adopter of new technology. He values clarity and simplicity over flashy features.
-*   **Risk Perspective:** Highly focused on financial, operational, and regulatory compliance risks. He sees risk management primarily as a way to protect the company's assets and ensure stability.
+*   **Risk Perspective:** Highly focused on financial, operational, and regulatory compliance risks. He sees risk management primarily as a way to protect the company'''s assets and ensure stability.
 *   **Goals for the App:**
     *   To understand if his company has any major, obvious gaps in its risk processes.
     *   To get a clear, easy-to-understand report that he can share with the board.
@@ -48,7 +48,8 @@ Here are four user profiles designed to guide preview user testing. These person
 *   **Name:** Dr. Imani Adebayo
 *   **Role:** Executive Director
 *   **Organization:** Global Health Advocates, an international NFP focused on healthcare access in remote regions.
-*   **Technical Proficiency:** Medium to High. She is resourceful and uses technology to maximize her organization's impact.
+*   **Country:** South Africa
+*   **Technical Proficiency:** Medium to High. She is resourceful and uses technology to maximize her organization'''s impact.
 *   **Risk Perspective:** Holistic and complex. She deals with geopolitical instability, donor compliance, beneficiary safety (safeguarding), partner due diligence, and reputational risk with every project.
 *   **Goals for the App:**
     *   To use a comprehensive tool that understands the unique context of NFP/NGO operations.
@@ -69,7 +70,7 @@ Here are four user profiles designed to guide preview user testing. These person
 *   **Role:** Board Chair (Volunteer Position)
 *   **Organization:** Oakwood Community Sports League, a local non-profit association.
 *   **Technical Proficiency:** Low. He is a retired coach and is most comfortable with face-to-face interactions and simple emails.
-*   **Risk Perspective:** Basic, focused on fiduciary duty. He wants to ensure the league is "doing things right" to protect the kids, the volunteers, and the organization's finances, but he isn't a risk management expert.
+*   **Risk Perspective:** Basic, focused on fiduciary duty. He wants to ensure the league is "doing things right" to protect the kids, the volunteers, and the organization'''s finances, but he isn'''t a risk management expert.
 *   **Goals for the App:**
     *   To get a simple, educational overview of what risk management entails for an organization like his.
     *   To identify any critical "red flags" that the board needs to address immediately.
